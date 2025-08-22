@@ -1,0 +1,442 @@
+INFO 2025-07-29 18:43:28,819 autoreload 28052 123751127719936 Watching for file changes with StatReloader
+INFO 2025-07-29 18:56:34,116 autoreload 29654 137826267652096 Watching for file changes with StatReloader
+INFO 2025-07-29 18:56:39,012 basehttp 29654 137826104505920 "GET /admin/core/doleance/32/change/ HTTP/1.1" 200 18558
+INFO 2025-07-29 18:56:39,055 basehttp 29654 137826104505920 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-07-29 18:56:50,756 basehttp 29654 137826104505920 "GET /admin/core/user/ HTTP/1.1" 200 13421
+INFO 2025-07-29 18:56:50,806 basehttp 29654 137826104505920 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-07-29 18:56:52,838 basehttp 29654 137826104505920 "GET /admin/core/user/28/change/ HTTP/1.1" 200 19915
+INFO 2025-07-29 18:56:52,910 basehttp 29654 137826104505920 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-07-29 18:57:00,031 basehttp 29654 137826078279232 "GET /api/categories/ HTTP/1.1" 200 52
+INFO 2025-07-29 18:57:00,113 basehttp 29654 137826086671936 "GET /api/doleances/ HTTP/1.1" 200 1678
+INFO 2025-07-29 18:57:00,130 basehttp 29654 137826078279232 "GET /api/categories/ HTTP/1.1" 200 52
+INFO 2025-07-29 18:57:00,164 basehttp 29654 137826086671936 "GET /api/doleances/ HTTP/1.1" 200 1678
+INFO 2025-07-29 18:57:41,598 basehttp 29654 137826078279232 "GET /api/categories/ HTTP/1.1" 200 52
+INFO 2025-07-29 18:57:41,629 basehttp 29654 137826078279232 "GET /api/categories/ HTTP/1.1" 200 52
+INFO 2025-07-29 18:57:41,632 basehttp 29654 137826086671936 "GET /api/doleances/ HTTP/1.1" 200 1678
+INFO 2025-07-29 18:57:41,700 basehttp 29654 137826086671936 "GET /api/doleances/ HTTP/1.1" 200 1678
+INFO 2025-07-29 19:00:57,203 basehttp 29654 137826078279232 "GET /api/categories/ HTTP/1.1" 200 52
+INFO 2025-07-29 19:00:57,243 basehttp 29654 137826086671936 "GET /api/doleances/ HTTP/1.1" 200 1678
+INFO 2025-07-29 19:00:57,259 basehttp 29654 137826078279232 "GET /api/categories/ HTTP/1.1" 200 52
+INFO 2025-07-29 19:00:57,327 basehttp 29654 137826086671936 "GET /api/doleances/ HTTP/1.1" 200 1678
+INFO 2025-07-29 19:01:17,226 basehttp 29654 137826078279232 "GET /api/categories/ HTTP/1.1" 200 52
+INFO 2025-07-29 19:01:17,246 basehttp 29654 137826086671936 "GET /api/doleances/ HTTP/1.1" 200 1678
+INFO 2025-07-29 19:01:31,079 basehttp 29654 137826078279232 "GET /api/categories/ HTTP/1.1" 200 52
+INFO 2025-07-29 19:01:31,104 basehttp 29654 137826086671936 "GET /api/doleances/ HTTP/1.1" 200 1678
+INFO 2025-07-29 19:01:31,119 basehttp 29654 137826078279232 "GET /api/categories/ HTTP/1.1" 200 52
+INFO 2025-07-29 19:01:31,161 basehttp 29654 137826086671936 "GET /api/doleances/ HTTP/1.1" 200 1678
+INFO 2025-07-29 19:02:07,474 basehttp 29654 137826086671936 "POST /api/token/ HTTP/1.1" 200 486
+WARNING 2025-07-29 19:02:07,491 log 29654 137826086671936 Not Found: /api/me/
+WARNING 2025-07-29 19:02:07,492 basehttp 29654 137826086671936 "GET /api/me/ HTTP/1.1" 404 14011
+INFO 2025-07-29 19:06:23,942 basehttp 29654 137826086671936 "POST /api/token/ HTTP/1.1" 200 486
+WARNING 2025-07-29 19:06:23,962 log 29654 137826086671936 Not Found: /api/me/
+WARNING 2025-07-29 19:06:23,962 basehttp 29654 137826086671936 "GET /api/me/ HTTP/1.1" 404 14011
+INFO 2025-07-29 19:06:26,124 basehttp 29654 137826086671936 "POST /api/token/ HTTP/1.1" 200 486
+WARNING 2025-07-29 19:06:26,139 log 29654 137826086671936 Not Found: /api/me/
+WARNING 2025-07-29 19:06:26,140 basehttp 29654 137826086671936 "GET /api/me/ HTTP/1.1" 404 14011
+INFO 2025-07-29 19:08:11,562 basehttp 29654 137826086671936 "POST /api/token/ HTTP/1.1" 200 486
+WARNING 2025-07-29 19:08:11,580 log 29654 137826086671936 Not Found: /api/me/
+WARNING 2025-07-29 19:08:11,581 basehttp 29654 137826086671936 "GET /api/me/ HTTP/1.1" 404 14011
+INFO 2025-07-29 19:11:07,047 basehttp 29654 137826086671936 "POST /api/token/ HTTP/1.1" 200 483
+WARNING 2025-07-29 19:11:07,065 log 29654 137826086671936 Not Found: /api/me/
+WARNING 2025-07-29 19:11:07,065 basehttp 29654 137826086671936 "GET /api/me/ HTTP/1.1" 404 14011
+INFO 2025-07-29 19:11:21,811 autoreload 29654 137826267652096 /home/mangaandrianarivoniaina/doléances/backend_django/backend/settings.py changed, reloading.
+INFO 2025-07-29 19:15:41,860 autoreload 32174 124837650944000 Watching for file changes with StatReloader
+INFO 2025-07-29 19:16:06,960 autoreload 32174 124837650944000 /home/mangaandrianarivoniaina/doléances/backend_django/core/serializers.py changed, reloading.
+INFO 2025-07-29 19:16:07,640 autoreload 32181 137847227371520 Watching for file changes with StatReloader
+INFO 2025-07-29 19:16:18,023 basehttp 32181 137847136839232 "GET /api/doleances/ HTTP/1.1" 200 1678
+INFO 2025-07-29 19:16:18,060 basehttp 32181 137847136839232 "GET /api/doleances/ HTTP/1.1" 200 1678
+INFO 2025-07-29 19:24:44,295 basehttp 32181 137847136839232 "GET /api/doleances/ HTTP/1.1" 200 1678
+INFO 2025-07-29 19:24:44,349 basehttp 32181 137847136839232 "GET /api/doleances/ HTTP/1.1" 200 1678
+INFO 2025-07-29 19:24:56,042 basehttp 32181 137847136839232 "GET /api/doleances/ HTTP/1.1" 200 1678
+INFO 2025-07-29 19:24:56,112 basehttp 32181 137847136839232 "GET /api/doleances/ HTTP/1.1" 200 1678
+INFO 2025-07-29 19:24:59,520 basehttp 32181 137847136839232 "GET /api/doleances/ HTTP/1.1" 200 1678
+INFO 2025-07-29 19:24:59,608 basehttp 32181 137847136839232 "GET /api/doleances/ HTTP/1.1" 200 1678
+ERROR 2025-07-29 19:25:03,704 log 32181 137847136839232 Internal Server Error: /api/messages/
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/dist-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/usr/local/lib/python3.10/dist-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/mixins.py", line 43, in list
+    return self.get_paginated_response(serializer.data)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 797, in data
+    ret = super().data
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 251, in data
+    self._data = self.to_representation(self.instance)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 715, in to_representation
+    return [
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 716, in <listcomp>
+    self.child.to_representation(item) for item in iterable
+  File "/home/mangaandrianarivoniaina/doléances/backend_django/core/serializers.py", line 129, in to_representation
+    data = super().to_representation(instance)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 525, in to_representation
+    for field in fields:
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 386, in _readable_fields
+    for field in self.fields.values():
+  File "/usr/local/lib/python3.10/dist-packages/django/utils/functional.py", line 47, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 374, in fields
+    for key, value in self.get_fields().items():
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 1105, in get_fields
+    field_class, field_kwargs = self.build_field(
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 1251, in build_field
+    return self.build_unknown_field(field_name, model_class)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 1369, in build_unknown_field
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: Field name `image` is not valid for model `Message` in `core.serializers.MessageSerializer`.
+ERROR 2025-07-29 19:25:03,706 basehttp 32181 137847136839232 "GET /api/messages/?doleance=32 HTTP/1.1" 500 159080
+ERROR 2025-07-29 19:25:03,940 log 32181 137847126349376 Internal Server Error: /api/messages/
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/dist-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/usr/local/lib/python3.10/dist-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/mixins.py", line 43, in list
+    return self.get_paginated_response(serializer.data)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 797, in data
+    ret = super().data
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 251, in data
+    self._data = self.to_representation(self.instance)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 715, in to_representation
+    return [
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 716, in <listcomp>
+    self.child.to_representation(item) for item in iterable
+  File "/home/mangaandrianarivoniaina/doléances/backend_django/core/serializers.py", line 129, in to_representation
+    data = super().to_representation(instance)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 525, in to_representation
+    for field in fields:
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 386, in _readable_fields
+    for field in self.fields.values():
+  File "/usr/local/lib/python3.10/dist-packages/django/utils/functional.py", line 47, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 374, in fields
+    for key, value in self.get_fields().items():
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 1105, in get_fields
+    field_class, field_kwargs = self.build_field(
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 1251, in build_field
+    return self.build_unknown_field(field_name, model_class)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 1369, in build_unknown_field
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: Field name `image` is not valid for model `Message` in `core.serializers.MessageSerializer`.
+ERROR 2025-07-29 19:25:03,941 basehttp 32181 137847126349376 "GET /api/messages/?doleance=32 HTTP/1.1" 500 159080
+ERROR 2025-07-29 19:25:06,761 log 32181 137847126349376 Internal Server Error: /api/messages/
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/dist-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/usr/local/lib/python3.10/dist-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/mixins.py", line 43, in list
+    return self.get_paginated_response(serializer.data)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 797, in data
+    ret = super().data
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 251, in data
+    self._data = self.to_representation(self.instance)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 715, in to_representation
+    return [
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 716, in <listcomp>
+    self.child.to_representation(item) for item in iterable
+  File "/home/mangaandrianarivoniaina/doléances/backend_django/core/serializers.py", line 129, in to_representation
+    data = super().to_representation(instance)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 525, in to_representation
+    for field in fields:
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 386, in _readable_fields
+    for field in self.fields.values():
+  File "/usr/local/lib/python3.10/dist-packages/django/utils/functional.py", line 47, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 374, in fields
+    for key, value in self.get_fields().items():
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 1105, in get_fields
+    field_class, field_kwargs = self.build_field(
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 1251, in build_field
+    return self.build_unknown_field(field_name, model_class)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 1369, in build_unknown_field
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: Field name `image` is not valid for model `Message` in `core.serializers.MessageSerializer`.
+ERROR 2025-07-29 19:25:06,763 basehttp 32181 137847126349376 "GET /api/messages/?doleance=32 HTTP/1.1" 500 159080
+ERROR 2025-07-29 19:25:08,636 log 32181 137847126349376 Internal Server Error: /api/messages/
+ERROR 2025-07-29 19:25:08,639 basehttp 32181 137847126349376 "POST /api/messages/ HTTP/1.1" 500 132
+ERROR 2025-07-29 19:25:18,963 log 32181 137847126349376 Internal Server Error: /api/messages/
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/dist-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/usr/local/lib/python3.10/dist-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/mixins.py", line 43, in list
+    return self.get_paginated_response(serializer.data)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 797, in data
+    ret = super().data
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 251, in data
+    self._data = self.to_representation(self.instance)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 715, in to_representation
+    return [
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 716, in <listcomp>
+    self.child.to_representation(item) for item in iterable
+  File "/home/mangaandrianarivoniaina/doléances/backend_django/core/serializers.py", line 129, in to_representation
+    data = super().to_representation(instance)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 525, in to_representation
+    for field in fields:
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 386, in _readable_fields
+    for field in self.fields.values():
+  File "/usr/local/lib/python3.10/dist-packages/django/utils/functional.py", line 47, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 374, in fields
+    for key, value in self.get_fields().items():
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 1105, in get_fields
+    field_class, field_kwargs = self.build_field(
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 1251, in build_field
+    return self.build_unknown_field(field_name, model_class)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 1369, in build_unknown_field
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: Field name `image` is not valid for model `Message` in `core.serializers.MessageSerializer`.
+ERROR 2025-07-29 19:25:18,963 basehttp 32181 137847126349376 "GET /api/messages/?doleance=32 HTTP/1.1" 500 159080
+INFO 2025-07-29 19:25:28,343 basehttp 32181 137847126349376 "POST /api/token/ HTTP/1.1" 200 486
+INFO 2025-07-29 19:25:28,365 basehttp 32181 137847126349376 "GET /api/me/ HTTP/1.1" 200 110
+INFO 2025-07-29 19:25:28,466 basehttp 32181 137847136839232 "GET /api/categories/ HTTP/1.1" 200 52
+INFO 2025-07-29 19:25:28,507 basehttp 32181 137847136839232 "GET /api/categories/ HTTP/1.1" 200 52
+INFO 2025-07-29 19:25:28,509 basehttp 32181 137847126349376 "GET /api/doleances/ HTTP/1.1" 200 1678
+INFO 2025-07-29 19:25:28,594 basehttp 32181 137847126349376 "GET /api/doleances/ HTTP/1.1" 200 1678
+ERROR 2025-07-29 19:25:30,376 log 32181 137847126349376 Internal Server Error: /api/messages/
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/dist-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/usr/local/lib/python3.10/dist-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/mixins.py", line 43, in list
+    return self.get_paginated_response(serializer.data)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 797, in data
+    ret = super().data
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 251, in data
+    self._data = self.to_representation(self.instance)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 715, in to_representation
+    return [
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 716, in <listcomp>
+    self.child.to_representation(item) for item in iterable
+  File "/home/mangaandrianarivoniaina/doléances/backend_django/core/serializers.py", line 129, in to_representation
+    data = super().to_representation(instance)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 525, in to_representation
+    for field in fields:
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 386, in _readable_fields
+    for field in self.fields.values():
+  File "/usr/local/lib/python3.10/dist-packages/django/utils/functional.py", line 47, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 374, in fields
+    for key, value in self.get_fields().items():
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 1105, in get_fields
+    field_class, field_kwargs = self.build_field(
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 1251, in build_field
+    return self.build_unknown_field(field_name, model_class)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 1369, in build_unknown_field
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: Field name `image` is not valid for model `Message` in `core.serializers.MessageSerializer`.
+ERROR 2025-07-29 19:25:30,377 basehttp 32181 137847126349376 "GET /api/messages/?doleance=32 HTTP/1.1" 500 159080
+ERROR 2025-07-29 19:25:30,513 log 32181 137847136839232 Internal Server Error: /api/messages/
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/dist-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/usr/local/lib/python3.10/dist-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/mixins.py", line 43, in list
+    return self.get_paginated_response(serializer.data)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 797, in data
+    ret = super().data
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 251, in data
+    self._data = self.to_representation(self.instance)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 715, in to_representation
+    return [
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 716, in <listcomp>
+    self.child.to_representation(item) for item in iterable
+  File "/home/mangaandrianarivoniaina/doléances/backend_django/core/serializers.py", line 129, in to_representation
+    data = super().to_representation(instance)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 525, in to_representation
+    for field in fields:
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 386, in _readable_fields
+    for field in self.fields.values():
+  File "/usr/local/lib/python3.10/dist-packages/django/utils/functional.py", line 47, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 374, in fields
+    for key, value in self.get_fields().items():
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 1105, in get_fields
+    field_class, field_kwargs = self.build_field(
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 1251, in build_field
+    return self.build_unknown_field(field_name, model_class)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 1369, in build_unknown_field
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: Field name `image` is not valid for model `Message` in `core.serializers.MessageSerializer`.
+ERROR 2025-07-29 19:25:30,516 basehttp 32181 137847136839232 "GET /api/messages/?doleance=32 HTTP/1.1" 500 159080
+ERROR 2025-07-29 19:25:33,395 log 32181 137847126349376 Internal Server Error: /api/messages/
+ERROR 2025-07-29 19:25:33,400 basehttp 32181 137847126349376 "POST /api/messages/ HTTP/1.1" 500 132
+ERROR 2025-07-29 19:25:33,491 log 32181 137847136839232 Internal Server Error: /api/messages/
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/dist-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/usr/local/lib/python3.10/dist-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/mixins.py", line 43, in list
+    return self.get_paginated_response(serializer.data)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 797, in data
+    ret = super().data
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 251, in data
+    self._data = self.to_representation(self.instance)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 715, in to_representation
+    return [
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 716, in <listcomp>
+    self.child.to_representation(item) for item in iterable
+  File "/home/mangaandrianarivoniaina/doléances/backend_django/core/serializers.py", line 129, in to_representation
+    data = super().to_representation(instance)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 525, in to_representation
+    for field in fields:
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 386, in _readable_fields
+    for field in self.fields.values():
+  File "/usr/local/lib/python3.10/dist-packages/django/utils/functional.py", line 47, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 374, in fields
+    for key, value in self.get_fields().items():
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 1105, in get_fields
+    field_class, field_kwargs = self.build_field(
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 1251, in build_field
+    return self.build_unknown_field(field_name, model_class)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 1369, in build_unknown_field
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: Field name `image` is not valid for model `Message` in `core.serializers.MessageSerializer`.
+ERROR 2025-07-29 19:25:33,492 basehttp 32181 137847136839232 "GET /api/messages/?doleance=32 HTTP/1.1" 500 159080
+ERROR 2025-07-29 19:25:37,695 log 32181 137847136839232 Internal Server Error: /api/messages/
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/dist-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/usr/local/lib/python3.10/dist-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/mixins.py", line 43, in list
+    return self.get_paginated_response(serializer.data)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 797, in data
+    ret = super().data
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 251, in data
+    self._data = self.to_representation(self.instance)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 715, in to_representation
+    return [
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 716, in <listcomp>
+    self.child.to_representation(item) for item in iterable
+  File "/home/mangaandrianarivoniaina/doléances/backend_django/core/serializers.py", line 129, in to_representation
+    data = super().to_representation(instance)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 525, in to_representation
+    for field in fields:
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 386, in _readable_fields
+    for field in self.fields.values():
+  File "/usr/local/lib/python3.10/dist-packages/django/utils/functional.py", line 47, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 374, in fields
+    for key, value in self.get_fields().items():
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 1105, in get_fields
+    field_class, field_kwargs = self.build_field(
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 1251, in build_field
+    return self.build_unknown_field(field_name, model_class)
+  File "/usr/local/lib/python3.10/dist-packages/rest_framework/serializers.py", line 1369, in build_unknown_field
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: Field name `image` is not valid for model `Message` in `core.serializers.MessageSerializer`.
+ERROR 2025-07-29 19:25:37,696 basehttp 32181 137847136839232 "GET /api/messages/?doleance=32 HTTP/1.1" 500 159080
+INFO 2025-07-29 19:30:31,454 basehttp 32181 137847136839232 "POST /api/token/ HTTP/1.1" 200 483
+INFO 2025-07-29 19:30:31,477 basehttp 32181 137847136839232 "GET /api/me/ HTTP/1.1" 200 104
+INFO 2025-07-29 19:30:31,564 basehttp 32181 137847136839232 "OPTIONS /api/users/ HTTP/1.1" 200 0
+INFO 2025-07-29 19:30:31,570 basehttp 32181 137846908253760 "OPTIONS /api/users/ HTTP/1.1" 200 0
+INFO 2025-07-29 19:30:31,613 basehttp 32181 137846908253760 "GET /api/users/ HTTP/1.1" 200 486
+INFO 2025-07-29 19:30:31,615 basehttp 32181 137847126349376 "GET /api/doleances/ HTTP/1.1" 200 1678
+INFO 2025-07-29 19:30:31,675 basehttp 32181 137847126349376 "GET /api/doleances/ HTTP/1.1" 200 1678
+INFO 2025-07-29 19:30:31,689 basehttp 32181 137846908253760 "GET /api/users/ HTTP/1.1" 200 486
+INFO 2025-07-29 19:31:02,915 autoreload 32181 137847227371520 /home/mangaandrianarivoniaina/doléances/backend_django/core/views.py changed, reloading.
+INFO 2025-07-29 19:31:03,469 autoreload 34299 138229745532928 Watching for file changes with StatReloader
+INFO 2025-07-29 19:31:10,039 autoreload 34299 138229745532928 /home/mangaandrianarivoniaina/doléances/backend_django/backend/settings.py changed, reloading.
